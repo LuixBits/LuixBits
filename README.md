@@ -14,7 +14,7 @@
 <a href="https://www.youtube.com/watch?v=y4aBRztkZC4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos-1.svg"><img src="assets/videos-1-light.svg" width="100%" align="top" alt="Video: Upgrading to NixOS 26.11? I boot 26.05 first (4 Dec 2026)"></picture></a>
 <a href="https://www.youtube.com/watch?v=RDiCamTmYQQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos-2.svg"><img src="assets/videos-2-light.svg" width="100%" align="top" alt="Video: I tried Luciole, Noctalia’s file manager for Linux (3 Dec 2026)"></picture></a>
 <a href="https://www.youtube.com/watch?v=BAJq9VFVCjc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos-3.svg"><img src="assets/videos-3-light.svg" width="100%" align="top" alt="Video: I ran Inkling 2 Mini on an 8 GB GPU to edit my web app (1 Dec 2026)"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/campfire.svg"><img src="assets/campfire-light.svg" width="100%" align="top" alt="A campsite: tent, campfire, pines and a blinking owl. 159 profile visitors so far."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/campfire.svg"><img src="assets/campfire-light.svg" width="100%" align="top" alt="A campsite: tent, campfire, pines and a blinking owl. 162 profile visitors so far."></picture>
 </p>
 
 <details><summary>more stats</summary>
